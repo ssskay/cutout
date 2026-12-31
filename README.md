@@ -1,4 +1,4 @@
-# Cutout
+# Cutout: offline background remover for Mac
 
 Removes image backgrounds on your Mac. No account, no API key, no per-image cost,
 and **no network access at all**.
@@ -9,6 +9,15 @@ is uploaded, nothing is downloaded, and there is nothing to sign up for.
 
 Built to replace remove.bg for two recurring jobs: eBay listing photos and
 Singapore ICA ID photos.
+
+## Use this when
+
+- You sell on eBay and want product photos on a plain white background.
+- You need a Singapore ICA ID photo at the right size, with the head height measured for you.
+- You want a transparent PNG for stickers, crafts or laser cutting.
+- You do not want to upload your photos to a website.
+
+There is no ready-made download yet, so for now you build it from source with Xcode. See [Install](#install).
 
 ## Offline by design, not by promise
 
@@ -161,15 +170,16 @@ macOS 14 or later. `VNGenerateForegroundInstanceMaskRequest` needs it.
 
 ## Install
 
-Download the DMG from [Releases](https://github.com/ssskay/cutout/releases),
-drag Cutout to Applications. It is signed and notarized, so it opens without a
-Gatekeeper warning.
+There is no download yet. A signed and notarized version is planned.
 
-Verify the download if you like:
+To build it yourself you need a Mac with Xcode:
 
 ```bash
-shasum -a 256 -c Cutout-macOS-1.0.0.dmg.sha256
+git clone https://github.com/ssskay/cutout.git
+open cutout/Cutout.xcodeproj
 ```
+
+Then choose your own team under Signing & Capabilities and press Run.
 
 ## Development
 
